@@ -3,7 +3,9 @@ Welcome to the Binaural-Beats therapy application for Android wiki!
 This app is open source and completly free, we are always looking for volunteers to help make it one of the best self help application on the market!
 
 **Documentation**
-[[Manual]]
+
+ * [[Manual]]
+ * [[Install]]
 
 **Getting involved**
 
