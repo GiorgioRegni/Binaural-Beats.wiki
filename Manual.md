@@ -7,7 +7,8 @@ This effect was discovered in 1839 by Heinrich Wilhelm Dove, and earned greater 
 ** How to use this application? **
 
 Follow this steps to get the most benefits from the various programs:
-* Use of headphones is required, binaural beats only works if two slightly different signals are sent to each ear. A quality in-ear headphones work best but any kind of headphones can be used, just make sure they are comfortable and ambient noise if any is blocked out.
+
+* Usage of headphones is required, binaural beats only works if two slightly different signals are sent to each ear. A quality in-ear headphones work best but any kind of headphones can be used, just make sure they are comfortable and ambient noise if any is blocked out.
 * Make sure you are in an environment that doesn't require your immediate attention, for example in a calm dark room or even in the subway if you're comfortably seated.
 * Try not to focus on anything at first and let your mind wander
 * Looking at the screen can help reach your desired state of mind as all visualisations are custom made to follow and enhance the beats.
