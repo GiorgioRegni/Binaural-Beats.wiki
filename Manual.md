@@ -15,4 +15,4 @@ Follow this steps to get the most benefits from all programs:
 
 ** Share your feedback **
 
-Don't hesitate to tweet @GiorgiorRegni or email binaural-beats@posterous.com to share your experience and help others!
+Don't hesitate to tweet @GiorgiorRegni or visit the forum at http://www.binaural-beats.ihunda.com/forum/ to share your experience and help others!
