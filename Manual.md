@@ -4,7 +4,7 @@ Binaural beats stimulates your brain by sending special auditory artifacts direc
 
 This effect was discovered in 1839 by Heinrich Wilhelm Dove, and earned greater public awareness in the late 20th century based on claims that binaural beats help induce relaxation, meditation, creativity and other desirable mental states. The effect on the brainwaves depends on the difference in frequencies of each tone, for example, if 300 Hz was played in one ear and 310 in the other, then the Binaural beat would have a frequency of 10 Hz.
 
-** How to use this application? **
+**How to use this application?**
 
 Follow this steps to get the most benefits from all programs:
 
@@ -13,6 +13,6 @@ Follow this steps to get the most benefits from all programs:
 * Try not to focus on anything at first and let your mind wander
 * Looking at the screen can help you reach a desired state of mind faster as all visualisations are custom made to follow and enhance the beats.
 
-** Share your feedback **
+**Share your feedback**
 
 Don't hesitate to tweet @GiorgiorRegni to share your experience and help others!
