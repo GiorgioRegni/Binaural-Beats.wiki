@@ -1,6 +1,6 @@
 **What are binaural beats?**
 
-Binaural beats stimulates your brain by sending special auditory artifacts directly into your headphones to produce subtle changes in behavior though entraiment of brainwaves frequency.
+Binaural beats stimulates your brain by sending special auditory artifacts directly into your headphones to produce subtle changes in behavior though entraiment of brainwaves frequency.f350#
 
 This effect was discovered in 1839 by Heinrich Wilhelm Dove, and earned greater public awareness in the late 20th century based on claims that binaural beats help induce relaxation, meditation, creativity and other desirable mental states. The effect on the brainwaves depends on the difference in frequencies of each tone, for example, if 300 Hz was played in one ear and 310 in the other, then the Binaural beat would have a frequency of 10 Hz.
 
